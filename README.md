@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=180&section=header&text=POORNIMA%20PAIDY&fontSize=42&fontColor=E2E8F0&fontAlignY=52&desc=AI%20Engineer%20%C2%B7%20Developer%20%C2%B7%20Builder&descAlignY=76&descSize=16&animation=fadeIn" alt="Poornima Paidy — AI Engineer, Developer, Builder" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:38BDF8&height=240&section=header&text=POORNIMA%20PAIDY&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Developer%20%C2%B7%20Builder&descSize=18&descAlignY=58&animation=twinkling" alt="Poornima Paidy — AI Engineer, Developer, Builder" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I'm+Poornima+%F0%9F%91%8B;Exploring+Generative+AI+and+LLM+reliability;Building+with+RAG%2C+vision+and+robotics;Understand+it.+Build+it.+Improve+it." alt="Animated introduction" />
 
 ### Building intelligent systems through AI, experimentation and engineering.
 
@@ -47,28 +49,34 @@ An intelligent EHR protection system focused on ransomware detection, trusted ba
 
 ---
 
-## Technical Skills
+## Tools & Technologies
 
-| Category | Technologies |
-|---|---|
-| **Programming** | Python, Java |
-| **AI & Machine Learning** | Machine Learning, Deep Learning, Reinforcement Learning |
-| **Generative AI** | LLMs, RAG, FAISS, ChromaDB |
-| **Probabilistic AI** | Bayesian Networks, uncertainty-aware reasoning |
-| **Robotics** | ROS 2, PyBullet, UAV systems |
-| **Developer Tools** | Git, GitHub, Linux, Docker |
+<table width="100%">
+<tr><td>
 
----
+<h3>Programming Languages</h3>
+<p><img src="https://skillicons.dev/icons?i=py,java,cpp,matlab&theme=light" alt="Python, Java, C++, MATLAB" /></p>
 
-## GitHub Overview
+</td></tr>
+<tr><td>
 
-<div align="center">
+<h3>AI, ML &amp; Computer Vision</h3>
+<p>PyTorch · TensorFlow · OpenCV · LLMs · RAG · FAISS · ChromaDB</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Poornima2028-aie&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics" />
+</td></tr>
+<tr><td>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poornima2028-aie&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=E2E8F0" alt="Most used languages" />
+<h3>Development &amp; Infrastructure</h3>
+<p>Git · GitHub · Linux · Docker · VS Code</p>
 
-</div>
+</td></tr>
+<tr><td>
+
+<h3>Robotics &amp; Simulation</h3>
+<p>ROS 2 · PyBullet · UAV systems</p>
+
+</td></tr>
+</table>
 
 ---
 
@@ -93,5 +101,7 @@ I'm open to meaningful collaborations, AI/ML projects, internship opportunities 
 <br/>
 
 <sub>Understand it. Build it. Improve it.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0B1120&height=120&section=footer" alt="" />
 
 </div>
